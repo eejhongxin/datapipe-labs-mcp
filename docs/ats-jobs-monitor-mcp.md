@@ -2,6 +2,7 @@
 
 - **Remote MCP Endpoint (Streamable HTTP)**: `https://datapipe-labs-1--ats-jobs-monitor-greenhouse-lever-ashby-mcp.apify.actor/mcp`
 - **Apify Store**: https://apify.com/datapipe_labs/ats-jobs-monitor-greenhouse-lever-ashby-mcp
+- **Live Example Task**: https://apify.com/datapipe_labs/ats-jobs-monitor-greenhouse-lever-ashby-mcp/examples/ats-jobs-monitor-greenhouse-lever-ashby-mcp-task
 - **Runtime & Scope**: 512 MB RAM, zero proxies, zero browsers. Reads official public JSON job-board APIs for Greenhouse, Lever (US & EU), and Ashby only (strict hardcoded ATS hostname allowlist, no login walls or candidate PII).
 
 ## What It Solves
