@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.eejhongxin/ats-jobs-monitor-mcp",
+  "title": "ATS Jobs Monitor MCP Server (Greenhouse, Lever & Ashby)",
+  "description": "Monitor public Greenhouse, Lever & Ashby job boards for target companies with 3-state diff & MCP.",
+  "version": "1.0.1",
+  "websiteUrl": "https://apify.com/datapipe_labs/ats-jobs-monitor-greenhouse-lever-ashby-mcp",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/eejhongxin/datapipe-labs-mcp/main/assets/actor-05-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/eejhongxin/datapipe-labs-mcp",
+    "source": "github",
+    "id": "1504157894"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://datapipe-labs-1--ats-jobs-monitor-greenhouse-lever-ashby-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {apify_token}",
+          "description": "Apify API token used to authenticate Standby MCP requests",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "apify_token": {
+              "description": "Your Apify API token from https://console.apify.com/settings/integrations",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
