@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.eejhongxin/germany-jobs-arbeitsagentur-mcp",
+  "title": "Germany Jobs MCP Server (Arbeitsagentur API)",
+  "description": "Search 1M+ live German job listings from Arbeitsagentur with English keys & EUR salaries via MCP.",
+  "version": "1.0.3",
+  "websiteUrl": "https://apify.com/datapipe_labs/germany-jobs-arbeitsagentur-api-mcp",
+  "repository": {
+    "url": "https://github.com/eejhongxin/datapipe-labs-mcp",
+    "source": "github",
+    "id": "1504157894"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://datapipe-labs-1--germany-jobs-arbeitsagentur-api-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {apify_token}",
+          "description": "Apify API token used to authenticate Standby MCP requests",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "apify_token": {
+              "description": "Your Apify API token from https://console.apify.com/settings/integrations",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
