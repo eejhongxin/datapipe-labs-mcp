@@ -2,6 +2,7 @@
 
 - **Remote MCP Endpoint (Streamable HTTP)**: `https://datapipe-labs-1--rss-atom-feed-monitor-incremental-mcp.apify.actor/mcp`
 - **Apify Store**: https://apify.com/datapipe_labs/rss-atom-feed-monitor-incremental-mcp
+- **Live Example Task**: https://apify.com/datapipe_labs/rss-atom-feed-monitor-incremental-mcp/examples/rss-atom-feed-monitor-incremental-mcp-task
 - **Runtime & Scope**: 512 MB RAM, zero proxies, zero browsers. Fetches public RSS 2.0, RSS 1.0, Atom 1.0, and JSON Feed 1.0/1.1 URLs only (never crawls linked article webpages).
 
 ## What It Solves
