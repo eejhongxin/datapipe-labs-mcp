@@ -3,7 +3,7 @@
   "name": "io.github.eejhongxin/germany-jobs-arbeitsagentur-mcp",
   "title": "Germany Jobs MCP Server (Arbeitsagentur API)",
   "description": "Search 1M+ live German job listings from Arbeitsagentur with English keys & EUR salaries via MCP.",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "websiteUrl": "https://apify.com/datapipe_labs/germany-jobs-arbeitsagentur-api-mcp",
   "repository": {
     "url": "https://github.com/eejhongxin/datapipe-labs-mcp",
@@ -29,6 +29,15 @@
             }
           }
         }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/eejhongxin/datapipe-labs-mcp/main/assets/actor-03-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
       ]
     }
   ]

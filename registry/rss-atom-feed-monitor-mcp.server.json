@@ -31,5 +31,14 @@
         }
       ]
     }
+  ],
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/eejhongxin/datapipe-labs-mcp/main/assets/actor-04-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
   ]
 }

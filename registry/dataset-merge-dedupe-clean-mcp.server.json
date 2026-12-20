@@ -3,7 +3,7 @@
   "name": "io.github.eejhongxin/dataset-merge-dedupe-clean-mcp",
   "title": "Dataset Merge, Dedupe & Clean MCP Server (DataPipe Labs)",
   "description": "Merge, dedupe, join & export Apify datasets, CSV, Excel, Parquet & Google Sheets over remote MCP.",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "websiteUrl": "https://apify.com/datapipe_labs/dataset-merge-dedupe-clean-mcp",
   "repository": {
     "url": "https://github.com/eejhongxin/datapipe-labs-mcp",
@@ -29,6 +29,15 @@
             }
           }
         }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/eejhongxin/datapipe-labs-mcp/main/assets/actor-01-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
       ]
     }
   ]

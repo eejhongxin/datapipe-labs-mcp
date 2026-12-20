@@ -3,7 +3,7 @@
   "name": "io.github.eejhongxin/uk-gov-tenders-mcp",
   "title": "UK Government Tenders MCP Server (Find a Tender & Contracts Finder)",
   "description": "Search live UK public tenders & awards from Find a Tender and Contracts Finder OCDS APIs via MCP.",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "websiteUrl": "https://apify.com/datapipe_labs/uk-gov-tenders-fts-contracts-finder-mcp",
   "repository": {
     "url": "https://github.com/eejhongxin/datapipe-labs-mcp",
@@ -29,6 +29,15 @@
             }
           }
         }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/eejhongxin/datapipe-labs-mcp/main/assets/actor-02-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
       ]
     }
   ]
